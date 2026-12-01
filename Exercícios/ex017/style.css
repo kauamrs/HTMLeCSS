@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+body {
+     background-image: linear-gradient(to right, #B4DB6F,#789342 );
+     font-family: Arial, Helvetica, sans-serif
+}
+
+main{
+    background-color: white;
+    border-radius: 10px;
+    width: 600px;
+    margin: auto;
+    padding: 10px;
+    box-shadow: 1px 1px 2px #323d1bd7;
+}
+
+h1 {
+    font-family: Courier 'Courier New', Courier, monospace;
+    color: #AE7F21;
+    text-align: center;
+   box-shadow: 1px 1px 2px #3f2400c8;
+}
+
+h2{
+    font-family: 'Courier New', Courier, monospace;
+    color: #F0AE44;
+}
+
+p{
+  text-align: justify;  
+}
